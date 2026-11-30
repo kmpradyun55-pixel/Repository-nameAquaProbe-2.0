@@ -1,0 +1,3 @@
+PASS / Webots Supervisor demo and control handlers
+(state, probes, initial L/min, final L/min, disrupted L, lost L)
+[('NORMAL', 0, 0.0, 0.0, 0.0, 0.0), ('RESOLVED', 1, 11.497479036582938, 0.0, 1.1199999998644965, 0.895270367648593), ('ABSTAINED', 1, 0.0, 0.0, 0.4906666666369829, 0.0), ('ABSTAINED', 3, 7.82492011817545, 7.82492011817545, 0.6869333332434147, 4.064936710789926)]
